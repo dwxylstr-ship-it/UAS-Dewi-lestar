@@ -12,6 +12,18 @@ st.set_page_config(page_title="Heart Disease Cleveland | UAS Dewi Lestari",
                    page_icon="♥", layout="wide")
 st.markdown("""
 <style>
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] * {
+    color: #53243a !important;
+    font-weight: 700 !important;
+    font-size: 24px !important;
+    white-space: normal !important;
+}
+
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] * {
+    color: #452839 !important;
+}
 [data-testid="stAppViewContainer"] {background:#fff9fb;}
 [data-testid="stHeader"] {background:rgba(255,249,251,.95);}
 [data-testid="stSidebar"] {background:#fce9ee;}
