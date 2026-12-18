@@ -1,0 +1,10 @@
+NAMA          : DEWI LESTARI
+NIM           : 241011402604
+KODE KELAS    : 05TPLK004
+DATASET       : HEART DISEASE (CLEVELAND) - UCI ML REPOSITORY
+
+JENIS         : KLASIFIKASI BINER (PENYAKIT JANTUNG)
+STREAMLIT LINK: [Isi URL aplikasi setelah berhasil deploy]
+GITHUB LINK   : [Isi URL repository GitHub]
+
+Pastikan kode kelas sesuai, serta aplikasi dapat dibuka sebelum dikumpulkan.
